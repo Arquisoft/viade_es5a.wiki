@@ -14,4 +14,4 @@ Adrián Vaz Sánchez is responsible for all the agreement reports that represent
 
 Christian, Luis Carlos and Adrián will study SOLID **front-end**, leaving **back-end** investigation for Javier and María Isabel.
 
-We discussed frameworks, tools as well as the documentation that all participants must study during these days and that will be translated into the working process that will lead us to the final product: **SOLID **(as mentioned before), **REACT**, **JSON**, **ARC42**, **Visual Studio Code**, **Docker**, **Bootstrap**, **GitKracken **and **RDF**, among others.
+We discussed frameworks, tools as well as the documentation that all participants must study during these days and that will be translated into the working process that will lead us to the final product: **SOLID** (as mentioned before), **REACT**, **JSON**, **ARC42**, **Visual Studio Code**, **Docker**, **Bootstrap**, **GitKracken** and **RDF**, among others.
