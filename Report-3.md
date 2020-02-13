@@ -12,7 +12,7 @@ _**Attendants:**_
 
 ***
 
-We assigned the last**sections (4, 5, 7, 8, 9)** to each attendant. Every single section mentioned before must be filled before next meeting in order to complete such part of the preliminary documentation.
+We assigned the last **sections (4, 5, 7, 8, 9)** to each attendant. Every single section mentioned before must be filled before next meeting in order to complete such part of the preliminary documentation.
 It is important to **remeber** that the section “12. Glossary” must be completed by everyone during the whole documentation life-cycle.
 
 Here is the list of assignments, sorted by section number:
