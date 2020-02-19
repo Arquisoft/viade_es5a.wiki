@@ -1,17 +1,18 @@
-SOFTWARE ARCHITECTURE: FIRST AGREEMENT REPORT
+_Oh, so... It looks like someone is interested in our project, don't you think so? Let me tell you, sir, that you have such a refined taste._
 
-The next **attendants were present** during the meeting (2020-1-20):
+* **Who are we?**
 
-Javier Martínez Álvarez (UO258092), 
-Christian Díaz González (UO258427), 
-María Isabel Fernández Pérez (UO257829), 
-Luis Carlos Hurlé Fleitas (UO257335) and 
-Adrián Vaz Sánchez (UO264046).
+We are future sofware architects, with our hearts set on **quality** as well as **interesting brand-new software projects**.
 
-Furthermore, we reached the next agreements:
+* **What is this?**
 
-Adrián Vaz Sánchez is responsible for all the agreement reports that represent the details of each session.
+This superb adventure takes place in the **SOLID enviorment**, an uncharted world for us. Our goal is to create a decentralized routes management system, called **VIADE**, avoiding D.O.A. (_Dead on arrival_ paraphrasing our military friends).
 
-Christian, Luis Carlos and Adrián will study SOLID **front-end**, leaving **back-end** investigation for Javier and María Isabel.
+Users will be able to **store their routes in their own pods (servers)** as well as view them in a map, **share** pictures, videos and other information **with their friends** (in case they have friends...). Anyway, if they share something, all their friends will be notified by the app (Do not forget that sharing is caring!)
 
-We discussed frameworks, tools as well as the documentation that all participants must study during these days and that will be translated into the working process that will lead us to the final product: **SOLID** (as mentioned before), **REACT**, **JSON**, **ARC42**, **Visual Studio Code**, **Docker**, **Bootstrap**, **GitKracken** and **RDF**, among others.
+* **What are our names?**
+
+The dauntless software warriors (our team members) names are: _Javier Martínez_, _Christian Díaz_, _María Isabel Pérez_, _Luis Carlos Hurlé_, _Adrián Vaz_ and _Gaspar Pisa_.
+
+
+_The best way to build our future is to code it!_
