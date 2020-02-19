@@ -12,7 +12,7 @@ Users will be able to **store their routes in their own pods (servers)** as well
 
 * **What are our names?**
 
-The dauntless software warriors (our team members) names are: _Javier Martínez_, _Christian Díaz_, _María Isabel Pérez_, _Luis Carlos Hurlé_, _Adrián Vaz_ and _Gaspar Pisa_.
+The dauntless software warriors (our team members) names are: _Javier Martínez_, _Christian Díaz_, _María Isabel Fernández_, _Luis Carlos Hurlé_, _Adrián Vaz_ and _Gaspar Pisa_.
 
 
 _The best way to build our future is to code it!_
