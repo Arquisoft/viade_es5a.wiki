@@ -5,7 +5,7 @@
    * _[Report 2](https://github.com/Arquisoft/viade_es5a/wiki/Report-2)_
    * _[Report 3](https://github.com/Arquisoft/viade_es5a/wiki/Report-3)_
 
-** Students**
+**Students**
    * _[Javier Martínez Álvarez](https://github.com/Arquisoft/viade_es5a/wiki/Javier)_
    * _[Christian Díaz González](https://github.com/Arquisoft/viade_es5a/wiki/Christian)_
    * _[María Isabel Fernández Pérez](https://github.com/Arquisoft/viade_es5a/wiki/María-Isabel)_
