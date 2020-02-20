@@ -1,10 +1,5 @@
 [**Home**](https://github.com/Arquisoft/viade_es5a/wiki/)
 
-**Agreement Reports**
-   * _[Report 1](https://github.com/Arquisoft/viade_es5a/wiki/Report-1)_
-   * _[Report 2](https://github.com/Arquisoft/viade_es5a/wiki/Report-2)_
-   * _[Report 3](https://github.com/Arquisoft/viade_es5a/wiki/Report-3)_
-
 **Students**
    * _[Javier Martínez Álvarez](https://github.com/Arquisoft/viade_es5a/wiki/Javier)_
    * _[Christian Díaz González](https://github.com/Arquisoft/viade_es5a/wiki/Christian)_
@@ -12,3 +7,8 @@
    * _[Luis Carlos Hurlé Fleitas](https://github.com/Arquisoft/viade_es5a/wiki/Luis-Carlos)_ 
    * _[Adrián Vaz Sánchez](https://github.com/Arquisoft/viade_es5a/wiki/Adrián)_ 
    * _[Gaspar Pisa](https://github.com/Arquisoft/viade_es5a/wiki/Gaspar)_ 
+
+**Agreement Reports**
+   * _[Report 1](https://github.com/Arquisoft/viade_es5a/wiki/Report-1)_
+   * _[Report 2](https://github.com/Arquisoft/viade_es5a/wiki/Report-2)_
+   * _[Report 3](https://github.com/Arquisoft/viade_es5a/wiki/Report-3)_
