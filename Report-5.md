@@ -13,12 +13,12 @@ _**Attendants:**_
 
 Here is the list of assignments:
 
-4. **Routes management (Add a route without milestones)**, assigned to _Adrián Vaz_.
+1. **Routes management (Add a route without milestones)**, assigned to _Adrián Vaz_.
 
-5. **Geojson management (related to API Maps)**, assigned to _Luis Carlos Hurlé_.
+2. **Geojson management (related to API Maps)**, assigned to _Luis Carlos Hurlé_.
 
-7. **Routes management (List routes)**, assigned to _Christian Díaz_.
+3. **Routes management (List routes)**, assigned to _Christian Díaz_.
 
-8. **Routes service (mock implementation)**, assigned to _Javier Martínez_.
+4. **Routes service (mock implementation)**, assigned to _Javier Martínez_.
 
-9. **Notifications management**, assigned to _María Isabel_.
+5. **Notifications management**, assigned to _María Isabel_.
