@@ -21,6 +21,6 @@ Here is the list of assignments:
 
 4. **Do undone previous tasks and Friends List**, assigned to _Christian Díaz_.
 
-5. **Delete unused files and do Back-end testing**, assigned to _Javier Martínez_.
+5. **Delete unused files, do Back-end testing and Fix Production Environment**, assigned to _Javier Martínez_.
 
 6. **Back-end testing and Friends Management Service**, assigned to _María Isabel_.
