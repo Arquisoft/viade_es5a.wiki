@@ -15,3 +15,4 @@
    * _[Report 4](https://github.com/Arquisoft/viade_es5a/wiki/Report-4)_
    * _[Report 5](https://github.com/Arquisoft/viade_es5a/wiki/Report-5)_
    * _[Report 6](https://github.com/Arquisoft/viade_es5a/wiki/Report-6)_
+   * _[Report 7](https://github.com/Arquisoft/viade_es5a/wiki/Report-7)_
