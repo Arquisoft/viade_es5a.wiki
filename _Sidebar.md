@@ -6,7 +6,6 @@
    * _[María Isabel Fernández Pérez](https://github.com/Arquisoft/viade_es5a/wiki/María-Isabel)_
    * _[Luis Carlos Hurlé Fleitas](https://github.com/Arquisoft/viade_es5a/wiki/Luis-Carlos)_ 
    * _[Adrián Vaz Sánchez](https://github.com/Arquisoft/viade_es5a/wiki/Adrián)_ 
-   * _[Gaspar Pisa](https://github.com/Arquisoft/viade_es5a/wiki/Gaspar)_ 
 
 **Agreement Reports**
    * _[Report 1](https://github.com/Arquisoft/viade_es5a/wiki/Report-1)_
