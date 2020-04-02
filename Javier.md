@@ -5,10 +5,11 @@
 
 5.- _Building Block Diagram (with María Isabel)_
 
-**_Third Delivery Task_**
+### APLICATION CONTRIBUTIONS
+**_Version 1.0.0 (02-04-2020)_**
 
-1.- _Documentation_
+* _Documentation_
 
-2.- _Media: Media models, services and front-end (Gallery and Uplaoder)_
+* _Media: Media models, services and front-end (Gallery and Uploader)_
 
-3.- _Testing: Data Service and Solid Adapter (with María Isabel)_
+* _Testing: Data Service and Solid Adapter (with María Isabel)_
