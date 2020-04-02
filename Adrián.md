@@ -5,7 +5,7 @@
 
 4.- _Solution Strategy_
 
-**_Aditional Tasks_**
+**_Additional Tasks_**
 * _Wiki Manager_ (meeting reports and wiki contents manager)
 
 ### APLICATION CONTRIBUTIONS
